@@ -1,0 +1,96 @@
+
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F4F8FA">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <!-- App Header -->
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="MediScan"
+            android:textSize="30sp"
+            android:textStyle="bold"
+            android:textColor="#0B2D52"
+            android:gravity="center"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Your Smart Pharmacy Assistant"
+            android:textSize="14sp"
+            android:gravity="center"
+            android:textColor="#607D8B"
+            android:layout_marginBottom="30dp"/>
+
+        <!-- Scan Medicine Button -->
+
+        <Button
+            android:id="@+id/btnScan"
+            android:layout_width="match_parent"
+            android:layout_height="60dp"
+            android:text="Scan Medicine"
+            android:textSize="18sp"
+            android:textColor="#FFFFFF"
+            android:backgroundTint="#00A99D"/>
+
+        <!-- Search Medicine -->
+
+        <Button
+            android:id="@+id/btnSearch"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:text="Search Medicine"
+            android:layout_marginTop="15dp"
+            android:backgroundTint="#0B2D52"
+            android:textColor="#FFFFFF"/>
+
+        <!-- Saved Medicines -->
+
+        <Button
+            android:id="@+id/btnMedicines"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:text="My Medicines"
+            android:layout_marginTop="15dp"
+            android:backgroundTint="#0B2D52"
+            android:textColor="#FFFFFF"/>
+
+        <!-- Reminders -->
+
+        <Button
+            android:id="@+id/btnReminders"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:text="Medication Reminders"
+            android:layout_marginTop="15dp"
+            android:backgroundTint="#0B2D52"
+            android:textColor="#FFFFFF"/>
+
+        <!-- Expiry Alert -->
+
+        <TextView
+            android:id="@+id/txtExpiryAlert"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Medicine Expiry Monitoring"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:textColor="#D84315"
+            android:gravity="center"
+            android:padding="20dp"
+            android:layout_marginTop="25dp"
+            android:background="#FFF0E8"/>
+
+    </LinearLayout>
+
+</ScrollView>
